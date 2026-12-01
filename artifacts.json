@@ -1,0 +1,58 @@
+{
+  "description": "فهرست ارتیفکت‌های زنبوریار و جای هر کدام در این مخزن. مخزن منبع اصلی کد است؛ ارتیفکت‌ها نسخهٔ منتشرشدهٔ همین پوشه‌ها هستند.",
+  "collectedAt": "2026-12-01",
+  "items": [
+    {
+      "id": "zanbooryar",
+      "title": "زنبوریار (برنامهٔ اصلی)",
+      "kind": "web-app",
+      "path": "apps/zanbooryar",
+      "entry": "index.html",
+      "artifact": "https://claude.ai/artifact/GAGY4gkFFfgo2JP5wy624e",
+      "artifactVersion": "1795085530-1072",
+      "capabilities": ["assets", "db", "user"]
+    },
+    {
+      "id": "labeler",
+      "title": "برچسب‌زن زنبوریار",
+      "kind": "web-app",
+      "path": "apps/labeler",
+      "entry": "index.html",
+      "artifact": "https://claude.ai/artifact/Xfb7WMxHDBZdK8nSo6up1g",
+      "artifactVersion": "1795666235-af36"
+    },
+    {
+      "id": "tab-icons",
+      "title": "نمادهای زبانه‌های زنبوریار (طرح)",
+      "kind": "design",
+      "path": "design/tab-icons/project",
+      "entry": "Main.dc.html",
+      "artifact": "https://claude.ai/artifact/YWBA85Z6ZBZiDCPJ7NtJe6",
+      "artifactVersion": "1795505120-1fc2"
+    },
+    {
+      "id": "labeler-design-doc",
+      "title": "سند طراحی ابزار برچسب‌گذاری زنبوریار",
+      "kind": "doc",
+      "artifact": "https://claude.ai/artifact/YNH1xuKgXDmtPc1sdcV3QE",
+      "note": "سند زنده در Claude Docs؛ در مخزن کپی نشده تا دو نسخهٔ ناهمسان نداشته باشیم."
+    },
+    {
+      "id": "location-roadmap-doc",
+      "title": "زنبوریار — نقشه راه لایه‌های مکان‌یابی زنبورستان",
+      "kind": "doc",
+      "artifact": "https://claude.ai/artifact/UWKRJTksH9eqJ5hUTuppXt",
+      "note": "سند زنده در Claude Docs؛ در مخزن کپی نشده."
+    },
+    {
+      "id": "zanbooryar-v1",
+      "title": "زنبوریار — نسخهٔ قدیمی تک‌فایلی (v35)",
+      "kind": "archive",
+      "path": "archive/zanbooryar-v1",
+      "entry": "index.html",
+      "artifact": "https://claude.ai/artifact/1ihtF2Cmgx1KGYc4oWnieW",
+      "artifactVersion": "1790277763-d728",
+      "note": "فقط برای مراجعه؛ نسخهٔ فعال apps/zanbooryar است."
+    }
+  ]
+}
